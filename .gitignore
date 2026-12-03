@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+
+# Downloaded reports, extracted images, indexes, and model-generated data
+/data/*
+!/data/apt_cti_reports/
+/data/apt_cti_reports/*
+!/data/apt_cti_reports/README.md

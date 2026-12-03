@@ -1,0 +1,562 @@
+[
+  {
+    "label": "answerable",
+    "question": "What is Operation Cloud Hopper and which APT group conducts it?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.989
+  },
+  {
+    "label": "answerable",
+    "question": "Which organizations or managed IT service providers does APT10 target?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9995
+  },
+  {
+    "label": "answerable",
+    "question": "How does the ChChes malware family create a mutex at runtime?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9997
+  },
+  {
+    "label": "answerable",
+    "question": "What custom loader for QuasarRAT did APT10 use in early 2017?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9997
+  },
+  {
+    "label": "answerable",
+    "question": "Which report links early PlugX domains to APT10 infrastructure?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9834
+  },
+  {
+    "label": "answerable",
+    "question": "How does APT10 exfiltrate stolen data through MSPs?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9992
+  },
+  {
+    "label": "answerable",
+    "question": "What Poison Ivy malware capabilities are documented in Operation Cloud Hopper Annex B?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.6375
+  },
+  {
+    "label": "answerable",
+    "question": "What malware families like SOURFACE, EVILTOSS, and CHOPSTICK does APT28 use?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.999
+  },
+  {
+    "label": "answerable",
+    "question": "What do APT28 malware compile times reveal about Moscow's time zone?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9914
+  },
+  {
+    "label": "answerable",
+    "question": "How did EVILTOSS communicate via SMTP and POP using mail.ru?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9618
+  },
+  {
+    "label": "answerable",
+    "question": "What NATO-themed decoy documents were used by APT28?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9965
+  },
+  {
+    "label": "answerable",
+    "question": "Who authored the Peering Into the Aquarium analysis of Sofacy?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.66
+  },
+  {
+    "label": "answerable",
+    "question": "How does the Sofacy first-stage tool swap in the exploit payload?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.909,
+    "max_rerank": 0.9937
+  },
+  {
+    "label": "answerable",
+    "question": "What Eastern European government and military targets does APT28 pursue?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9996
+  },
+  {
+    "label": "answerable",
+    "question": "How does CloudDuke use Microsoft OneDrive for command and control and exfiltration?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9937
+  },
+  {
+    "label": "answerable",
+    "question": "What is the US letter fax test page decoy in CloudDuke and CozyDuke campaigns?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9963
+  },
+  {
+    "label": "answerable",
+    "question": "Which classes from the Z framework appear in the BastionSolution trojan?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.2567
+  },
+  {
+    "label": "answerable",
+    "question": "How long have The Dukes been conducting Russian cyberespionage?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9986
+  },
+  {
+    "label": "answerable",
+    "question": "What tools do The Dukes leave behind after initial CozyDuke infection?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9895
+  },
+  {
+    "label": "answerable",
+    "question": "How does OnionDuke use Tor nodes according to the Dukes whitepaper?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.979
+  },
+  {
+    "label": "answerable",
+    "question": "What kind of gaming companies did Winnti target in Kaspersky's research?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9977
+  },
+  {
+    "label": "answerable",
+    "question": "How does the Winnti bot download and deploy malicious plugins in memory?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9986
+  },
+  {
+    "label": "answerable",
+    "question": "What is Trojan.Skelky and where did Symantec identify skeleton key malware?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9984
+  },
+  {
+    "label": "answerable",
+    "question": "Which DLL filenames and hashes such as HookDC.dll appear in Backdoor.Winnti Trojan.Skelky?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.917,
+    "max_rerank": 0.9982
+  },
+  {
+    "label": "answerable",
+    "question": "What happened in the XYZ incident described in the Winnti report?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9949
+  },
+  {
+    "label": "answerable",
+    "question": "Why was Backdoor.Winnti associated with stolen digital certificates?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.993
+  },
+  {
+    "label": "answerable",
+    "question": "When did the Carbanak attacks against banks and financial institutions begin?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.8434
+  },
+  {
+    "label": "answerable",
+    "question": "How were latest Carbanak samples digitally signed to appear less suspicious?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9968
+  },
+  {
+    "label": "answerable",
+    "question": "What BAT file appendix detects Carbanak infection using hostname?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9946
+  },
+  {
+    "label": "answerable",
+    "question": "What point-of-sale systems does Win32/Wemosis target as a PoS RAM scraper?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.909,
+    "max_rerank": 0.9997
+  },
+  {
+    "label": "answerable",
+    "question": "What spear-phishing email language was sent to the largest electronic payment service in Russia?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.8466
+  },
+  {
+    "label": "answerable",
+    "question": "What did CSIS and ESET publish about new Carbanak samples?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.985
+  },
+  {
+    "label": "answerable",
+    "question": "What is the key encrypted mechanism of APT-TOCS targeting China's government agency?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9966
+  },
+  {
+    "label": "answerable",
+    "question": "Which platforms such as Windows, Linux, and Mac are discussed in Antiy Labs' APT-TOCS analysis?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9968
+  },
+  {
+    "label": "answerable",
+    "question": "What is ZPP file compressor (bcae706c00e07936fc41ac47d671fc40) in Operation Wilted Tulip?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9999
+  },
+  {
+    "label": "answerable",
+    "question": "Which security firms published Operation Wilted Tulip in July 2017?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9971
+  },
+  {
+    "label": "answerable",
+    "question": "How does Operation Wilted Tulip use web hacking and embedded OLE objects?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.5121
+  },
+  {
+    "label": "answerable",
+    "question": "What does ClearSky's Operation Wilted Tulip report say about reconnaissance and exfiltration?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.9882
+  },
+  {
+    "label": "answerable",
+    "question": "What Resource Hacker MD5 hash 75500884143A052795EC7D2E61AC3261 appears in Cloud Hopper?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.9,
+    "max_rerank": 0.2548
+  },
+  {
+    "label": "answerable",
+    "question": "What HTTP GET request pattern is shown in the Cloud Hopper Annex B traffic screenshot?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.538
+  },
+  {
+    "label": "unanswerable",
+    "question": "dscsdkl",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "asdfqwerzxcv",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "qqqwww12345",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "blarglefloop",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "xkcd9988zz",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "mnopqr7788",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "hjklpoiuy",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "zzzxxxyyy",
+    "vocab_ok": false,
+    "vocab_ratio": 0.0,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the capital of France?",
+    "vocab_ok": true,
+    "vocab_ratio": 1.0,
+    "max_rerank": 0.0102
+  },
+  {
+    "label": "unanswerable",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "vocab_ok": false,
+    "vocab_ratio": 0.429,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "How do you bake a chocolate sourdough cake?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.5,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the boiling point of liquid nitrogen?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.625,
+    "max_rerank": 0.0001
+  },
+  {
+    "label": "unanswerable",
+    "question": "Who wrote Pride and Prejudice?",
+    "vocab_ok": false,
+    "vocab_ratio": 0.4,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "How many planets are in the solar system?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.875,
+    "max_rerank": 0.0075
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the tallest mountain in South America?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.875,
+    "max_rerank": 0.0008
+  },
+  {
+    "label": "unanswerable",
+    "question": "How do photosynthesis and chlorophyll work?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.667,
+    "max_rerank": 0.0003
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the exchange rate between USD and EUR today?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.8,
+    "max_rerank": 0.0067
+  },
+  {
+    "label": "unanswerable",
+    "question": "Who painted the Mona Lisa?",
+    "vocab_ok": false,
+    "vocab_ratio": 0.4,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "How do I configure a Kubernetes Ingress controller?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.625,
+    "max_rerank": 0.0112
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the time complexity of quicksort in the worst case?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.818,
+    "max_rerank": 0.335
+  },
+  {
+    "label": "unanswerable",
+    "question": "How do React useEffect cleanup functions work?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.857,
+    "max_rerank": 0.0001
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the difference between TCP and UDP checksums in IPv6?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.818,
+    "max_rerank": 0.4366
+  },
+  {
+    "label": "unanswerable",
+    "question": "How do you write a Dockerfile for a FastAPI microservice?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.7,
+    "max_rerank": 0.0524
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is PostgreSQL MVCC vacuuming?",
+    "vocab_ok": false,
+    "vocab_ratio": 0.4,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "What malware does APT99 use?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.8,
+    "max_rerank": 0.0007
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does APT88 compromise quantum encryption satellites?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.571,
+    "max_rerank": 0.0003
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is CVE-2025-99999 and which router does it affect?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.667,
+    "max_rerank": 0.0168
+  },
+  {
+    "label": "unanswerable",
+    "question": "How did LockBit 4.0 extort hospitals in 2025?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.5,
+    "max_rerank": 0.0006
+  },
+  {
+    "label": "unanswerable",
+    "question": "What tools did Scattered Spider use against MGM Resorts?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.556,
+    "max_rerank": 0.0047
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does Volt Typhoon live off the land in US water utilities?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.667,
+    "max_rerank": 0.0
+  },
+  {
+    "label": "unanswerable",
+    "question": "What zero-day did Lazarus Group use in the Bybit heist?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.7,
+    "max_rerank": 0.0407
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does Midnight Blizzard exploit OAuth applications in 2024?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.667,
+    "max_rerank": 0.9532
+  },
+  {
+    "label": "unanswerable",
+    "question": "What is the architecture of WannaCry kill switch domain registration in 2023?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.833,
+    "max_rerank": 0.0005
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does BlackCat ALPHV Rust ransomware encrypt ESXi?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.5,
+    "max_rerank": 0.0016
+  },
+  {
+    "label": "unanswerable",
+    "question": "What Android spyware did Pegasus NSO Group deploy in 2024?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.6,
+    "max_rerank": 0.8964
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does Cobalt Strike 4.10 beacon sleep mask obfuscate heap?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.9,
+    "max_rerank": 0.0492
+  },
+  {
+    "label": "unanswerable",
+    "question": "What exploits did Salt Typhoon use against telecom providers?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.889,
+    "max_rerank": 0.0007
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does Akira ransomware target Cisco AnyConnect VPNs?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.75,
+    "max_rerank": 0.0013
+  },
+  {
+    "label": "unanswerable",
+    "question": "What backdoor does APT777 deploy on macOS Sequoia?",
+    "vocab_ok": true,
+    "vocab_ratio": 0.75,
+    "max_rerank": 0.0017
+  },
+  {
+    "label": "unanswerable",
+    "question": "How does Sandworm's AcidRain wiper target ViaSat modems?",
+    "vocab_ok": false,
+    "vocab_ratio": 0.444,
+    "max_rerank": 0.0
+  }
+]

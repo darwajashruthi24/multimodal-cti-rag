@@ -1,0 +1,5 @@
+setup,group_hit_at_5,MRR,correct_refusals,wrong_refusals
+Baseline hybrid,100.0%,1.0,0/40 (0.0%),0/40 (0.0%)
++ Contextual Retrieval,100.0%,1.0,0/40 (0.0%),0/40 (0.0%)
++ CRAG,100.0%,1.0,39/40 (97.5%),0/40 (0.0%)
++ Both (Contextual + CRAG),100.0%,1.0,40/40 (100.0%),0/40 (0.0%)
